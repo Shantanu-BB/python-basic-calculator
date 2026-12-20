@@ -6,17 +6,16 @@
 }
 
 body {
-    background-image: url("./background.jpg");
+    background-image: url("/static/background.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-
     min-height: 100vh;
+
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
 }
 
 .calculator {
