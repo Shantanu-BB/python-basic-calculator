@@ -6,13 +6,12 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #e9efff;
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
 }
 
 .calculator {
