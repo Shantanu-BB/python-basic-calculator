@@ -1,0 +1,74 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9efff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    box-shadow: 0 5px 20px #aaa;
+}
+
+.calculator h1 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.calculator h2 {
+    margin-top: 15px;
+    font-size: 20px;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile responsive design */
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+
+    .calculator {
+        max-width: 100%;
+        padding: 22px;
+    }
+
+    .calculator h1 {
+        font-size: 22px;
+    }
+}

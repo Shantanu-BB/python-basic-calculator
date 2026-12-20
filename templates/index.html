@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Mobile Responsive Support -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator Made by शर्वरी 🌸 </title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <h1>Calculator Made by शर्वरी 🌸</h1>
+
+        <form method="POST">
+
+            <input type="number"
+                   step="any"
+                   name="num1"
+                   placeholder="First Number"
+                   required>
+
+            <select name="operator">
+                <option value="+">Addition (+)</option>
+                <option value="-">Subtraction (-)</option>
+                <option value="*">Multiplication (*)</option>
+                <option value="/">Division (/)</option>
+            </select>
+
+            <input type="number"
+                   step="any"
+                   name="num2"
+                   placeholder="Second Number"
+                   required>
+
+            <button type="submit">Calculate</button>
+
+        </form>
+
+        <h2>Result: {{ result }}</h2>
+
+    </div>
+
+</body>
+</html>
