@@ -16,7 +16,7 @@ body {
             rgba(0, 0, 0, 0.20),
             rgba(0, 0, 0, 0.20)
         ),
-        url("/static/background.png");
+        url("/static/background.jpg");
 
     background-size: cover;
     background-position: center;
